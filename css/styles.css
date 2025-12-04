@@ -1,0 +1,28 @@
+/* styles.css - compilado desde styles.scss (ejemplo) */
+.panel-amarillo {
+  margin: 1rem;
+  padding: 1rem;
+  background-color: #ffd400;
+  color: #000;
+  border: 1px solid #e6b300;
+}
+
+.panel-rojo {
+  margin: 1rem;
+  padding: 1rem;
+  background-color: #e63946;
+  color: #fff;
+  border: 1px solid #b22b35;
+}
+
+.panel-verde {
+  margin: 1rem;
+  padding: 1rem;
+  background-color: #2a9d8f;
+  color: #fff;
+  border: 1px solid #227a69;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}

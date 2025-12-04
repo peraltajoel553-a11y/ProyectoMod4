@@ -1,0 +1,1 @@
+Carpeta de distribución. Ejecuta `npm run build` para generar archivos aquí.

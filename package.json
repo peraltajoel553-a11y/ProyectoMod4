@@ -1,0 +1,19 @@
+{
+  "name": "bootstrap-modal-project",
+  "version": "1.0.0",
+  "description": "Proyecto de ejemplo: Bootstrap modal, SCSS, Less, NPM scripts y task runner (Gulp).",
+  "scripts": {
+    "scss": "node-sass -o css/ scss/",
+    "less": "lessc less/styles.less css/less-styles.css",
+    "build": "npm run scss && npm run less && gulp build",
+    "start": "live-server"
+  },
+  "devDependencies": {
+    "node-sass": "^9.0.0",
+    "less": "^4.1.3",
+    "gulp": "^4.0.2",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-rename": "^2.0.0",
+    "gulp-uglify": "^3.0.2"
+  }
+}
